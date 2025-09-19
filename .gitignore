@@ -1,6 +1,7 @@
 # Environment variables
 .env
 config/.env
+config/credentials.env
 
 # Python
 __pycache__/
