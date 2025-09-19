@@ -1,0 +1,60 @@
+# Core dependencies
+requests==2.31.0
+python-dotenv==1.0.0
+Pillow==10.0.1
+aiohttp==3.8.6
+
+# Reddit API
+praw==7.7.1
+
+# OpenAI
+openai==1.3.0
+
+# Image processing
+Pillow==10.0.1
+
+# HTTP requests
+requests==2.31.0
+aiohttp==3.8.6
+
+# JSON handling
+ujson==5.8.0
+
+# Logging
+colorlog==6.7.0
+
+# System monitoring
+psutil==5.9.6
+
+# Date/time handling
+python-dateutil==2.8.2
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Async support
+aiofiles==23.2.1
+
+# HTTP client
+httpx==0.25.2
+
+# JSON schema validation
+jsonschema==4.19.2
+
+# Configuration management
+pydantic==2.5.0
+
+# Logging formatters
+structlog==23.2.0
+
+# System utilities
+click==8.1.7
+
+# Base58 encoding
+base58==2.1.1
+
+# Development dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
